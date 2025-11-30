@@ -1,0 +1,89 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Elite Fitness Center</title>
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+<header>
+  <nav>
+    <img src="images/logo.png" class="logo" alt="Elite Fitness Logo">
+    <ul>
+      <li><a class="active" href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="slides" id="slides">
+    <img src="images/slider1.jpg" alt="Gym slide 1">
+    <img src="images/slider2.jpg" alt="Gym slide 2">
+    <img src="images/slider3.jpg" alt="Gym slide 3">
+  </div>
+
+  <div class="overlay">
+    <div style="max-width:640px;">
+      <h1>Welcome to Elite Fitness Center</h1>
+      <p>Your journey to strength, discipline and transformation begins here.</p>
+      <div class="cta">
+        <a class="btn" href="services.html">View Our Services</a>
+        <a class="btn-outline" href="contact.html">Join Today</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main>
+  <section>
+    <h2>Popular Services</h2>
+    <div class="services-grid">
+      <div class="service">
+        <img src="images/slide_real_1.jpg" alt="Personal training">
+        <h3>Personal Training</h3>
+        <p>One-to-one sessions with certified trainers to meet your goals.</p>
+      </div>
+      <div class="service">
+        <img src="images/slide_real_2.jpg" alt="Group classes">
+        <h3>Group Classes</h3>
+        <p>High energy classes: HIIT, Zumba, Yoga and Strength.</p>
+      </div>
+      <div class="service">
+        <img src="images/hero1.jpg" alt="Gym access">
+        <h3>Gym Membership</h3>
+        <p>24/7 access to modern equipment and open floor space.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© 2025 | Developed by Den Tech — Elite Fitness Center</p>
+</footer>
+
+<script>
+// Simple JS slider
+(function(){
+  const slides = document.getElementById('slides');
+  const total = slides.children.length;
+  let index = 0;
+  function show(i){
+    slides.style.transform = 'translateX(' + (-100 * i) + '%)';
+  }
+  function next(){
+    index = (index + 1) % total;
+    show(index);
+  }
+  // auto slide every 4s
+  setInterval(next, 4000);
+})();
+</script>
+
+</body>
+</html>
